@@ -1,0 +1,45 @@
+{
+  "cell": 40,
+  "states": {
+    "idle": {
+      "row": 0,
+      "frames": 24,
+      "ms": 130
+    },
+    "walk": {
+      "row": 1,
+      "frames": 4,
+      "ms": 100
+    },
+    "scan": {
+      "row": 2,
+      "frames": 24,
+      "ms": 100
+    },
+    "think": {
+      "row": 3,
+      "frames": 32,
+      "ms": 130
+    },
+    "sleep": {
+      "row": 4,
+      "frames": 32,
+      "ms": 150
+    },
+    "wave": {
+      "row": 5,
+      "frames": 16,
+      "ms": 110
+    },
+    "error": {
+      "row": 6,
+      "frames": 24,
+      "ms": 90
+    },
+    "boot": {
+      "row": 7,
+      "frames": 32,
+      "ms": 100
+    }
+  }
+}
